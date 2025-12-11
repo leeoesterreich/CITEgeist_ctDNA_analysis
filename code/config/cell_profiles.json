@@ -1,0 +1,33 @@
+{
+    "Cancer Cells": {
+        "Major": ["EPCAM-1"],
+        "Minor": ["SDC1-1", "KRT5-1"]
+    },
+    "Immunosuppressive Macrophages (CD163+)": {
+        "Major": ["CD68-1", "CD163-1"],
+        "Minor": ["CD14-1"]
+    },
+    "Inflammatory Macrophages (CD14+HLA-DR+)": {
+        "Major": ["CD68-1", "CD14-1", "HLA-DRA"],
+        "Minor": []
+    },
+    "T Cell–Interacting Macrophages (CD11c+)": {
+        "Major": ["CD68-1", "ITGAX-1"],
+        "Minor": []
+    },
+    "CD4 T Cells": {
+        "Major": ["CD3E-1", "CD4-1"]
+    },
+    "CD8 T Cells": {
+        "Major": ["CD3E-1", "CD8A-1"]
+    },
+    "B Cells": {
+        "Major": ["MS4A1-1", "CD19-1"]
+    },
+    "Endothelial Cells": {
+        "Major": ["PECAM1-1"]
+    },
+    "Fibroblasts": {
+        "Major": ["ACTA2-1"]
+    }
+} 
